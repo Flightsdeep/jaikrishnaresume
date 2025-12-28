@@ -1,12 +1,10 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Professional Resume</title>
+  <title>Jai Krishna | AI Engineer</title>
   <style>
-    /* Base layout */
     :root {
       --bg: #ffffff;
       --text: #1a1a1a;
@@ -16,31 +14,18 @@
       --chip: #f3f4f6;
     }
     * { box-sizing: border-box; }
-    html, body { height: 100%; }
     body {
       margin: 0;
-      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
     }
-
-    /* Page */
     .page {
       max-width: 960px;
       margin: 32px auto;
       padding: 0 24px;
     }
-    .resume {
-      display: grid;
-      grid-template-columns: 1fr 300px;
-      gap: 24px;
-    }
-    @media (max-width: 900px) {
-      .resume { grid-template-columns: 1fr; }
-    }
-
-    /* Header */
     header {
       border-bottom: 2px solid var(--border);
       padding-bottom: 16px;
@@ -49,12 +34,11 @@
     .name {
       font-size: 2rem;
       font-weight: 700;
-      letter-spacing: 0.2px;
     }
     .title {
       color: var(--muted);
-      font-weight: 500;
       margin-top: 4px;
+      font-weight: 500;
     }
     .contact {
       display: flex;
@@ -64,14 +48,14 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
-    .contact a {
-      color: inherit;
-      text-decoration: none;
-      border-bottom: 1px dotted transparent;
+    .resume {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 24px;
     }
-    .contact a:hover { border-bottom-color: currentColor; }
-
-    /* Section */
+    @media (max-width: 900px) {
+      .resume { grid-template-columns: 1fr; }
+    }
     section {
       margin: 20px 0;
     }
@@ -83,17 +67,12 @@
       color: var(--accent);
       margin-bottom: 10px;
     }
-    .muted { color: var(--muted); }
-
-    /* Summary */
-    .summary {
-      background: #fafafa;
+    .summary, .item {
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 14px 16px;
+      background: #fafafa;
     }
-
-    /* Skills */
     .chips {
       display: flex;
       flex-wrap: wrap;
@@ -106,31 +85,18 @@
       padding: 6px 10px;
       font-size: 0.9rem;
     }
-
-    /* Experience / Projects list */
     .items {
       display: grid;
       gap: 16px;
     }
-    .item {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 16px;
-    }
     .item-header {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 8px;
     }
-    .role {
-      font-weight: 600;
-    }
-    .company {
-      color: var(--muted);
-      font-weight: 500;
-    }
+    .role { font-weight: 600; }
+    .company { color: var(--muted); }
     .meta {
       color: var(--muted);
       font-size: 0.92rem;
@@ -141,349 +107,195 @@
       padding-left: 18px;
     }
     .bullets li { margin: 6px 0; }
-
-    /* Sidebar */
     .sidebar .section-title { margin-top: 0; }
-    .edu-item {
-      margin-bottom: 12px;
-    }
-    .edu-item .degree { font-weight: 600; }
-    .edu-item .school { color: var(--muted); }
+    .edu-item { margin-bottom: 12px; }
+    .degree { font-weight: 600; }
+    .school { color: var(--muted); }
     .divider {
       height: 1px;
       background: var(--border);
       margin: 14px 0;
     }
-
-    /* Print */
-    @media print {
-      body { background: #fff; }
-      .page { margin: 0; max-width: none; padding: 0; }
-      .item, .summary { border-color: #ddd; }
-      .chip { background: #f6f6f6; }
-      a { text-decoration: none; color: inherit; }
-    }
   </style>
 </head>
 <body>
-  <div class="page">
-    <header>
-      <div class="name">JAI KRISHNA </div>
-      <div class="title">Senior Software Engineer</div>
-      <div class="contact">
-        <span>Salem, TN, India</span>
-        <span>•</span>
-        <a href="mailto:jaikrishnaads@gmail.com">jaikrishnaads@gmail.com</a>
-        <span>•</span>
-        <a href="tel:+91-98765-43210">+91 98765 43210</a>
-      </div>
-    </header>
 
-    <main class="resume">
-      <!-- Main column -->
-      <div class="main">
-        <section>
-          <div class="section-title">Summary</div>
-          <div class="summary">
-            I HAVE NO FRIENDS NO HABBIT THE ONLY THING I AM SEEKING NOW DEATH NOT ONE PERSENTAGE OF HOPE IS THERE I ONLY THING I NEED IT A MEANING OF LIFE AND SOME BUCKES TO LIVE 
-          </div>
-        </section>
+<div class="page">
+  <header>
+    <div class="name">JAI KRISHNA</div>
+    <div class="title">AI Content Engineer | LLM Prototyping | System Builder</div>
+    <div class="contact">
+    <span>Salem, Tamil Nadu, India</span>
+    <span>•</span>
+    <a href="mailto:jaikrishnaads@gmail.com">jaikrishnaads@gmail.com</a>
+    <span>•</span>
+    <a href="https://www.linkedin.com/in/jai-krishna-b6a11831a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
+    <span>•</span>
+    <a href="https://github.com/flightsdeep" target="_blank" rel="noopener">GitHub</a>
+</div>
 
-        <section>
-          <div class="section-title">Skills</div>
-          <div class="chips">
-            <span class="chip">JavaScript / TypeScript</span>
-            <span class="chip">React / Next.js</span>
-            <span class="chip">Node.js / Express</span>
-            <span class="chip">GraphQL / REST</span>
-            <span class="chip">PostgreSQL / MongoDB</span>
-            <span class="chip">AWS (Lambda, ECS, RDS)</span>
-            <span class="chip">CI/CD (GitHub Actions)</span>
-            <span class="chip">Testing (Jest, Playwright)</span>
-            <span class="chip">System Design</span>
-          </div>
-        </section>
+  </header>
 
-        <section>
-          <div class="section-title">Experience</div>
-          <div class="items">
-            <article class="item">
-              <div class="item-header">
-                <div>
-                  <div class="role">Senior Software Engineer</div>
-                  <div class="company">PayWave Technologies</div>
-                </div>
-                <div class="meta">Jan 2022 — Present • Bengaluru, India</div>
-              </div>
-              <ul class="bullets">
-                <li>Led migration to serverless microservices, reducing infrastructure costs by 28% and improving release cadence.</li>
-                <li>Architected a real-time transaction dashboard using React, WebSockets, and GraphQL, cutting incident response time by 35%.</li>
-                <li>Implemented robust testing strategy (Jest + Playwright), increasing coverage to 85% and reducing regressions.</li>
-              </ul>
-            </article>
-
-            <article class="item">
-              <div class="item-header">
-                <div>
-                  <div class="role">Full-Stack Engineer</div>
-                  <div class="company">Nimbus Cloud</div>
-                </div>
-                <div class="meta">Aug 2018 — Dec 2021 • Remote</div>
-              </div>
-              <ul class="bullets">
-                <li>Built multi-tenant SaaS features with Next.js and Node.js, supporting 50k+ monthly active users.</li>
-                <li>Optimized PostgreSQL queries and caching, improving key API latency from 220ms to 60ms.</li>
-                <li>Collaborated with design and product to ship accessible UI components and design system guidelines.</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-
-        <section>
-          <div class="section-title">Projects</div>
-          <div class="items">
-            <article class="item">
-              <div class="item-header">
-                <div>
-                  <div class="role">OpenFin Ledger</div>
-                  <div class="company">Personal • TypeScript, Node.js, Postgres</div>
-                </div>
-                <div class="meta">2024</div>
-              </div>
-              <ul class="bullets">
-                <li>Self-hosted budgeting tool with OAuth, role-based access, and audit logs.</li>
-                <li>Exposed a REST + GraphQL API with comprehensive validation and rate limiting.</li>
-              </ul>
-            </article>
-
-            <article class="item">
-              <div class="item-header">
-                <div>
-                  <div class="role">React Component Kit</div>
-                  <div class="company">Personal • React, Storybook, Jest</div>
-                </div>
-                <div class="meta">2023</div>
-              </div>
-              <ul class="bullets">
-                <li>Accessible, themeable UI primitives with unit and visual tests.</li>
-                <li>Published as an NPM package; integrated into two production apps.</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-      </div>
-<!-- Sidebar -->
-<aside class="sidebar">
-    <section>
-      <div class="section-title">Education</div>
-      <div class="edu-item">
-        <div class="degree">b.tech artifike intellegence and data science</div>
-        <div class="school">SONA college of Technology</div>
-        <div class="muted">2023 — 2027 • Salem, India</div>
-      </div>
-      <div class="divider"></div>
-      <div class="edu-item">
-        <div class="degree">Certification: AWS Solutions Architect Associate</div>
-        <div class="muted">Issued 2022 • Valid through 2025</div>
-      </div>
-    </section>
-  
-    <section>
-      <div class="section-title">Highlights</div>
-      <ul class="bullets">
-        <li>Mentored 6 engineers; established code review and onboarding practices.</li>
-        <li>Speaker at ReactConf India 2023 on performance optimization.</li>
-        <li>Community contributor to Open Source accessibility tools.</li>
-      </ul>
-    </section>
-  
-    <section>
-      <div class="divider"></div>
-      <div class="section-title">Objective</div>
-      <ul class="bullets">
-        <li>
-          <div class="muted">
-            <!-- Consider revising this objective to reflect your professional goals -->
-            Seeking a full-stack role to build accessible, performant products and mentor engineering teams.
-          </div>
-        </li>
-      </ul>
-    </section>
-  
-    <!-- Mini Game: Number Guess -->
-    <section class="mini-game" aria-labelledby="game-title">
-      <div class="divider"></div>
-      <div class="section-title" id="game-title">Mini game: Number guess</div>
-      <div class="game-card" role="group" aria-label="Guess a number between 1 and 20">
-        <p class="muted">Pick a number between 1 and 20. You have 5 tries.</p>
-  
-        <form class="game-form" id="guess-form" autocomplete="off">
-          <label for="guess-input" class="game-label">Your guess</label>
-          <input
-            id="guess-input"
-            class="game-input"
-            type="number"
-            min="1"
-            max="20"
-            inputmode="numeric"
-            placeholder="e.g., 7"
-            aria-describedby="guess-help"
-            required
-          />
-          <div id="guess-help" class="muted">Press Enter or click Guess.</div>
-  
-          <div class="game-actions">
-            <button type="submit" class="game-btn">Guess</button>
-            <button type="button" class="game-btn game-btn-secondary" id="reset-btn" aria-label="Reset game">Reset</button>
-          </div>
-        </form>
-  
-        <div class="game-status" id="status" aria-live="polite"></div>
-        <div class="game-stats">
-          <span><strong>Tries:</strong> <span id="tries">0</span>/5</span>
+  <main class="resume">
+    <div class="main">
+      <section>
+        <div class="section-title">Summary</div>
+        <div class="summary">
+          AI and Data Science undergraduate focused on building execution driven systems.
+          Specialized in rapid prototyping, LLM assisted workflows, and converting raw resources into structured professional content.
+          Strong bias toward shipping usable outputs over theory.
         </div>
+      </section>
+
+      <section>
+        <div class="section-title">Skills</div>
+        <div class="chips">
+          <span class="chip">Vibe Coding</span>
+          <span class="chip">LLM Prototyping</span>
+          <span class="chip">Content Systems</span>
+          <span class="chip">Rapid Prototyping</span>
+          <span class="chip">Python</span>
+          <span class="chip">Machine Learning</span>
+          <span class="chip">Prompt Engineering</span>
+          <span class="chip">Workflow Automation</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-title">Experience</div>
+        <div class="items">
+          <article class="item">
+            <div class="item-header">
+              <div>
+                <div class="role">Content Growth Builder</div>
+                <div class="company">Independent Projects</div>
+              </div>
+              <div class="meta">2023 – Present</div>
+            </div>
+            <ul class="bullets">
+              <li>Scaled niche Instagram content using hook driven visuals and systemized posting workflows.</li>
+              <li>Designed repeatable formats for high retention short form content.</li>
+            </ul>
+          </article>
+
+          <article class="item">
+            <div class="item-header">
+              <div>
+                <div class="role">ML Prototype Builder</div>
+                <div class="company">Academic Projects</div>
+              </div>
+              <div class="meta">2024</div>
+            </div>
+            <ul class="bullets">
+              <li>Built a real estate price prediction prototype using synthetic datasets.</li>
+              <li>Focused on logic validation and end to end pipeline clarity.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-title">Projects</div>
+        <div class="items">
+          <article class="item">
+            <div class="item-header">
+              <div>
+                <div class="role">LinkedIn Resource Converter</div>
+                <div class="company">LLM Powered System</div>
+              </div>
+              <div class="meta">2025</div>
+            </div>
+            <ul class="bullets">
+              <li>Built a system that converts raw notes and resources into professional LinkedIn posts.</li>
+              <li>Reduced content creation time through structured prompt pipelines.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section>
+  <div class="section-title">Projects</div>
+  <div class="items">
+    <article class="item">
+      <div class="item-header">
+        <div>
+          <div class="role">Home Price Prediction System</div>
+          <div class="company">Machine Learning Prototype</div>
+        </div>
+        <div class="meta">2024</div>
       </div>
-    </section>
-  </aside>
-  
-  <style>
-    /* Mini game styles – scoped to sidebar */
-    .mini-game .game-card {
-      border: 1px solid #e2e2e2;
-      border-radius: 10px;
-      padding: 12px;
-      background: #fafafa;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.06);
-      margin-top: 8px;
-    }
-    .mini-game .game-form {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .mini-game .game-label {
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-    .mini-game .game-input {
-      padding: 8px 10px;
-      border: 1px solid #d3d3d3;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      width: 100%;
-    }
-    .mini-game .game-input:focus {
-      outline: 2px solid #3b82f6;
-      border-color: #3b82f6;
-    }
-    .mini-game .game-actions {
-      display: flex;
-      gap: 8px;
-    }
-    .mini-game .game-btn {
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: none;
-      background: #3b82f6;
-      color: #fff;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .mini-game .game-btn:hover { background: #2563eb; }
-    .mini-game .game-btn:focus { outline: 2px solid #1d4ed8; }
-    .mini-game .game-btn-secondary {
-      background: #e5e7eb;
-      color: #111827;
-    }
-    .mini-game .game-status {
-      min-height: 24px;
-      font-weight: 600;
-      margin-top: 4px;
-    }
-    .mini-game .game-stats {
-      margin-top: 4px;
-      font-size: 0.9rem;
-    }
-    .mini-game .muted {
-      color: #6b7280;
-      font-size: 0.9rem;
-    }
-    .divider {
-      border-bottom: 1px solid #e5e7eb;
-      margin: 10px 0;
-    }
-  </style>
-  
-  <script>
-    (function () {
-      const MAX_TRIES = 5;
-      let secret = Math.floor(Math.random() * 20) + 1;
-      let tries = 0;
-      let finished = false;
-  
-      const form = document.getElementById('guess-form');
-      const input = document.getElementById('guess-input');
-      const status = document.getElementById('status');
-      const triesEl = document.getElementById('tries');
-      const resetBtn = document.getElementById('reset-btn');
-  
-      function setStatus(msg) {
-        status.textContent = msg;
-      }
-  
-      function resetGame() {
-        secret = Math.floor(Math.random() * 20) + 1;
-        tries = 0;
-        finished = false;
-        triesEl.textContent = tries;
-        input.value = '';
-        input.disabled = false;
-        setStatus('New game started! Guess a number between 1 and 20.');
-        input.focus();
-      }
-  
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        if (finished) return;
-  
-        const val = Number(input.value);
-        if (!Number.isInteger(val) || val < 1 || val > 20) {
-          setStatus('Please enter a whole number between 1 and 20.');
-          input.focus();
-          return;
-        }
-  
-        tries++;
-        triesEl.textContent = tries;
-  
-        if (val === secret) {
-          setStatus(`You got it! ${val} is correct.`);
-          finished = true;
-          input.disabled = true;
-          return;
-        }
-  
-        if (tries >= MAX_TRIES) {
-          setStatus(`Out of tries. The number was ${secret}. Press Reset to play again.`);
-          finished = true;
-          input.disabled = true;
-          return;
-        }
-  
-        setStatus(val < secret ? 'Too low. Try a higher number.' : 'Too high. Try a lower number.');
-        input.select();
-      });
-  
-      resetBtn.addEventListener('click', resetGame);
-  
-      // Initialize
-      setStatus('Guess a number between 1 and 20.');
-    })();
-  </script>
-  
-    </main>
+      <ul class="bullets">
+        <li>Built an end to end home price prediction model using synthetic datasets to simulate real market conditions.</li>
+        <li>Designed feature pipelines covering location, size, amenities, and pricing trends.</li>
+        <li>Focused on interpretability, validation logic, and rapid iteration rather than academic accuracy.</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <div class="item-header">
+        <div>
+          <div class="role">LinkedIn Resource Converter</div>
+          <div class="company">LLM Powered Content System</div>
+        </div>
+        <div class="meta">2025</div>
+      </div>
+      <ul class="bullets">
+        <li>Built a system that converts raw notes, discussions, and resources into professional LinkedIn posts.</li>
+        <li>Used structured prompt pipelines to ensure consistency, tone control, and scalability.</li>
+      </ul>
+    </article>
   </div>
+</section>
+<article class="item">
+  <div class="item-header">
+    <div>
+      <div class="role">Market Basket Analysis using Apriori</div>
+      <div class="company">Data Warehouse Project</div>
+    </div>
+    <div class="meta">2024</div>
+  </div>
+  <ul class="bullets">
+    <li>Designed a data warehouse schema to store transactional retail data for analysis.</li>
+    <li>Implemented the Apriori algorithm to identify frequent itemsets and association rules.</li>
+    <li>Analyzed support and confidence metrics to extract actionable purchasing patterns.</li>
+  </ul>
+</article>
+
+
+    </div>
+
+    <aside class="sidebar">
+      <section>
+        <div class="section-title">Education</div>
+        <div class="edu-item">
+          <div class="degree">B.Tech Artificial Intelligence and Data Science</div>
+          <div class="school">Sona College of Technology</div>
+          <div class="muted">2023 – 2027 • Salem, India</div>
+        </div>
+      </section>
+
+      <section>
+        <div class="divider"></div>
+        <div class="section-title">Specialization</div>
+        <ul class="bullets">
+          <li>Vibe coding driven execution</li>
+          <li>LLM assisted content engineering</li>
+          <li>Rapid system validation</li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="divider"></div>
+        <div class="section-title">Objective</div>
+        <ul class="bullets">
+          <li>Seeking roles focused on applied AI, content systems, and rapid prototyping.</li>
+            <li>Starting from zero is not a limitation. Given ownership, I scale systems from zero to impact.</li>
+    <li>Operate with a broad mindset, capable of contributing as a builder, operator, or consultant.</li>
+    <li>If hired, my focus is upgrading processes, improving clarity, and scaling execution across content and systems.</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+</div>
+
 </body>
 </html>
-```
